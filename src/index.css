@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Tiro Devanagari Hindi", Georgia, serif;
+  --font-sans: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Amiri", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #fbf9f5;
+    color: #1c1917;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+.archival-hairline {
+  border-color: rgba(28, 25, 23, 0.11);
+}
